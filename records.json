@@ -1,0 +1,192 @@
+{
+  "parks": [
+    {
+      "id": "east",
+      "budget": 430000
+    },
+    {
+      "id": "west",
+      "budget": 920000
+    }
+  ],
+  "seats": [
+    {
+      "id": "e01",
+      "park": "east",
+      "entity": "horizon",
+      "representative": "p1",
+      "date": "2026-11-01"
+    },
+    {
+      "id": "w01",
+      "park": "west",
+      "entity": "horizon",
+      "representative": "p2",
+      "date": "2026-11-01"
+    },
+    {
+      "id": "e02",
+      "park": "east",
+      "entity": "amber",
+      "representative": "p3",
+      "date": "2026-11-01"
+    },
+    {
+      "id": "w02",
+      "park": "west",
+      "entity": "pebble",
+      "representative": "p4",
+      "date": "2026-11-01"
+    },
+    {
+      "id": "w03",
+      "park": "west",
+      "entity": "skyline",
+      "representative": "p5",
+      "date": "2026-11-01"
+    }
+  ],
+  "clauses": [
+    {
+      "id": "c11",
+      "clause": "gallery",
+      "revision": 1,
+      "parks": [
+        "east"
+      ],
+      "amount": 140000,
+      "binding": "separate"
+    },
+    {
+      "id": "c21",
+      "clause": "docks",
+      "revision": 1,
+      "parks": [
+        "east",
+        "west"
+      ],
+      "amount": 280000,
+      "binding": "joint"
+    },
+    {
+      "id": "c22",
+      "clause": "docks",
+      "revision": 2,
+      "parks": [
+        "east",
+        "west"
+      ],
+      "amount": 320000,
+      "binding": "joint"
+    },
+    {
+      "id": "c31",
+      "clause": "nursery",
+      "revision": 1,
+      "parks": [
+        "west"
+      ],
+      "amount": 110000,
+      "binding": "separate"
+    }
+  ],
+  "windows": [
+    {
+      "id": "nov",
+      "opens": "2026-11-28T09:00:00Z",
+      "closes": "2026-11-28T17:00:00Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "m1",
+      "type": "submit_vote",
+      "seat": "w01",
+      "by": "p2",
+      "clause": "c21",
+      "choice": "yes",
+      "at": "2026-11-28T15:20:00Z"
+    },
+    {
+      "id": "m2",
+      "type": "submit_vote",
+      "seat": "e02",
+      "by": "p3",
+      "clause": "c11",
+      "choice": "yes",
+      "at": "2026-11-28T16:20:00Z"
+    },
+    {
+      "id": "m3",
+      "type": "amend",
+      "from_clause": "c21",
+      "clause": "c22",
+      "by": "secretary",
+      "at": "2026-11-28T16:35:00Z"
+    },
+    {
+      "id": "m4",
+      "type": "submit_vote",
+      "seat": "w01",
+      "by": "p2",
+      "clause": "c21",
+      "choice": "no",
+      "at": "2026-11-28T16:36:00Z"
+    },
+    {
+      "id": "m4b",
+      "type": "submit_vote",
+      "seat": "w02",
+      "by": "p4",
+      "clause": "c22",
+      "choice": "yes",
+      "at": "2026-11-28T16:43:00Z"
+    },
+    {
+      "id": "m4c",
+      "type": "submit_vote",
+      "seat": "w01",
+      "by": "p2",
+      "clause": "c22",
+      "choice": "yes",
+      "at": "2026-11-28T16:44:00Z"
+    },
+    {
+      "id": "m4d",
+      "type": "submit_vote",
+      "seat": "e01",
+      "by": "p1",
+      "clause": "c22",
+      "choice": "yes",
+      "at": "2026-11-28T16:45:00Z"
+    },
+    {
+      "id": "m4e",
+      "type": "submit_vote",
+      "seat": "e02",
+      "by": "p3",
+      "clause": "c22",
+      "choice": "yes",
+      "at": "2026-11-28T16:50:00Z"
+    },
+    {
+      "id": "m5",
+      "type": "roster_correction",
+      "seat": "w02",
+      "eligible_at_cutoff": false,
+      "at": "2026-11-29T11:50:00Z"
+    }
+  ],
+  "contracts": [
+    {
+      "id": "ACT-1",
+      "clauses": [
+        "c11"
+      ],
+      "by": "east-agent",
+      "commitment": "DG-2026",
+      "signed_at": "2026-11-29T10:00:00Z",
+      "amount": 90000
+    }
+  ]
+}
