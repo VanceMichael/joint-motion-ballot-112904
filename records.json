@@ -170,6 +170,15 @@
       "at": "2026-11-28T16:50:00Z"
     },
     {
+      "id": "m4f",
+      "type": "submit_vote",
+      "seat": "w03",
+      "by": "p5",
+      "clause": "c22",
+      "choice": "no",
+      "at": "2026-11-28T16:52:00Z"
+    },
+    {
       "id": "m5",
       "type": "roster_correction",
       "seat": "w02",
@@ -187,6 +196,16 @@
       "commitment": "DG-2026",
       "signed_at": "2026-11-29T10:00:00Z",
       "amount": 90000
+    },
+    {
+      "id": "ACT-2",
+      "clauses": [
+        "c22"
+      ],
+      "by": "joint-agent",
+      "commitment": "JD-2026",
+      "signed_at": "2026-11-29T10:20:00Z",
+      "amount": 180000
     }
   ]
 }
